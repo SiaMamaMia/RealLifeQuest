@@ -1,17 +1,13 @@
-//
-//  RealLifeQuestApp.swift
-//  RealLifeQuest
-//
-//  Created by Z K on 15.08.25.
-//
-
 import SwiftUI
 
 @main
 struct RealLifeQuestApp: App {
+    @StateObject private var appState = AppState()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(appState)
         }
     }
 }
